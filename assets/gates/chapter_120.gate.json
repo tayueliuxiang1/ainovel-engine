@@ -1,0 +1,42 @@
+{
+  "chapter_file": "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\ainovel-engine\\03_chapters\\chapter_120.md",
+  "chapter_name": "chapter_120.md",
+  "chapter_number": 120,
+  "checked_at": "2026-11-30T08:19:16.656Z",
+  "file_mtime_ms": 1796026697984.6733,
+  "file_sha256": "98d72e600e822f200ce680620a7956341f3641c60fbc014c6e2ee6c147e754ca",
+  "total_chars": 2594,
+  "line_count": 102,
+  "passed": true,
+  "strict_passed": true,
+  "errors": [],
+  "warnings": [],
+  "notices": [],
+  "ai_trace": {
+    "ai_vocab_count": 0,
+    "ai_vocab_density_per_1k": 0,
+    "ai_vocab_hits": [],
+    "weak_adverb_count": 2,
+    "weak_adverb_density_per_1k": 0.81,
+    "weak_adverb_hits": [
+      {
+        "adverb": "微微",
+        "count": 1
+      },
+      {
+        "adverb": "深深",
+        "count": 1
+      }
+    ],
+    "paragraph_unique_ratio": 1,
+    "max_paragraph_repeat": 1
+  },
+  "style_metrics": {
+    "total_cjk_chars": 2231,
+    "paragraph_count": 50,
+    "sentence_count": 72,
+    "avg_sentence_cjk": 30.99,
+    "avg_paragraph_cjk": 44.62,
+    "dialogue_ratio": 0
+  }
+}

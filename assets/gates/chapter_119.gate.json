@@ -1,0 +1,38 @@
+{
+  "chapter_file": "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\ainovel-engine\\03_chapters\\chapter_119.md",
+  "chapter_name": "chapter_119.md",
+  "chapter_number": 119,
+  "checked_at": "2026-11-30T08:19:16.523Z",
+  "file_mtime_ms": 1796026601189.0723,
+  "file_sha256": "720bc8224be02a9f46eb13ac95625d9fc554fb529a3bc1d45d1ffc751282f5f5",
+  "total_chars": 2590,
+  "line_count": 90,
+  "passed": true,
+  "strict_passed": true,
+  "errors": [],
+  "warnings": [],
+  "notices": [],
+  "ai_trace": {
+    "ai_vocab_count": 0,
+    "ai_vocab_density_per_1k": 0,
+    "ai_vocab_hits": [],
+    "weak_adverb_count": 1,
+    "weak_adverb_density_per_1k": 0.4,
+    "weak_adverb_hits": [
+      {
+        "adverb": "轻轻",
+        "count": 1
+      }
+    ],
+    "paragraph_unique_ratio": 1,
+    "max_paragraph_repeat": 1
+  },
+  "style_metrics": {
+    "total_cjk_chars": 2265,
+    "paragraph_count": 44,
+    "sentence_count": 69,
+    "avg_sentence_cjk": 32.83,
+    "avg_paragraph_cjk": 51.48,
+    "dialogue_ratio": 0
+  }
+}
