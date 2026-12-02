@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-02T08:40:19.694Z",
+  "updated_at": "2026-12-02T09:21:54.970Z",
   "config": {
     "cooldowns": {
       "conflict_thrill": 2,
@@ -13,16 +13,16 @@
     "max_consecutive_conflict": 2
   },
   "style_baseline": {
-    "computed_at": "2026-12-02T08:40:19.693Z",
-    "chapters_analyzed": 123,
-    "golden_window": "Ch21-Ch123",
-    "avg_cjk_per_chapter": 3288.98,
-    "avg_paragraphs": 63.52,
-    "avg_sentence_cjk": 35.69,
-    "avg_paragraph_cjk": 51.69,
+    "computed_at": "2026-12-02T09:21:54.969Z",
+    "chapters_analyzed": 126,
+    "golden_window": "Ch21-Ch126",
+    "avg_cjk_per_chapter": 3265.25,
+    "avg_paragraphs": 62.69,
+    "avg_sentence_cjk": 35.89,
+    "avg_paragraph_cjk": 52.29,
     "avg_dialogue_ratio": 0.25,
     "avg_ai_vocab_per_1k": 0.01,
-    "avg_weak_adverb_per_1k": 0.85
+    "avg_weak_adverb_per_1k": 0.84
   },
   "history": [
     {
