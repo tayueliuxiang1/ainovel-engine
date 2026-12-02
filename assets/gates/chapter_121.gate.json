@@ -1,0 +1,38 @@
+{
+  "chapter_file": "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\ainovel-engine\\03_chapters\\chapter_121.md",
+  "chapter_name": "chapter_121.md",
+  "chapter_number": 121,
+  "checked_at": "2026-12-02T08:39:44.186Z",
+  "file_mtime_ms": 1796200776086.0032,
+  "file_sha256": "25869026814b3ddb4c091a0411ba430a60ba1b57fb0d5a1beaeca6e55be22b1c",
+  "total_chars": 2827,
+  "line_count": 60,
+  "passed": true,
+  "strict_passed": true,
+  "errors": [],
+  "warnings": [],
+  "notices": [],
+  "ai_trace": {
+    "ai_vocab_count": 0,
+    "ai_vocab_density_per_1k": 0,
+    "ai_vocab_hits": [],
+    "weak_adverb_count": 1,
+    "weak_adverb_density_per_1k": 0.36,
+    "weak_adverb_hits": [
+      {
+        "adverb": "悄然",
+        "count": 1
+      }
+    ],
+    "paragraph_unique_ratio": 1,
+    "max_paragraph_repeat": 1
+  },
+  "style_metrics": {
+    "total_cjk_chars": 2475,
+    "paragraph_count": 29,
+    "sentence_count": 57,
+    "avg_sentence_cjk": 43.42,
+    "avg_paragraph_cjk": 85.34,
+    "dialogue_ratio": 0.4392
+  }
+}

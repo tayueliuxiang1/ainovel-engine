@@ -1,0 +1,42 @@
+{
+  "chapter_file": "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\ainovel-engine\\03_chapters\\chapter_122.md",
+  "chapter_name": "chapter_122.md",
+  "chapter_number": 122,
+  "checked_at": "2026-12-02T08:39:44.307Z",
+  "file_mtime_ms": 1796200776723.943,
+  "file_sha256": "ffb5401d3359ef75b1084ed3bd6ce2f43699b17329f57b72ea813e03eb8636f0",
+  "total_chars": 2946,
+  "line_count": 82,
+  "passed": true,
+  "strict_passed": true,
+  "errors": [],
+  "warnings": [],
+  "notices": [],
+  "ai_trace": {
+    "ai_vocab_count": 0,
+    "ai_vocab_density_per_1k": 0,
+    "ai_vocab_hits": [],
+    "weak_adverb_count": 3,
+    "weak_adverb_density_per_1k": 1.05,
+    "weak_adverb_hits": [
+      {
+        "adverb": "缓缓",
+        "count": 2
+      },
+      {
+        "adverb": "淡淡",
+        "count": 1
+      }
+    ],
+    "paragraph_unique_ratio": 1,
+    "max_paragraph_repeat": 1
+  },
+  "style_metrics": {
+    "total_cjk_chars": 2588,
+    "paragraph_count": 40,
+    "sentence_count": 70,
+    "avg_sentence_cjk": 36.97,
+    "avg_paragraph_cjk": 64.7,
+    "dialogue_ratio": 0.2716
+  }
+}
