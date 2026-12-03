@@ -1,0 +1,33 @@
+{
+  "chapter_file": "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\ainovel-engine\\03_chapters\\chapter_130.md",
+  "chapter_name": "chapter_130.md",
+  "chapter_number": 130,
+  "checked_at": "2026-12-03T06:48:29.420Z",
+  "file_mtime_ms": 1796280468784.23,
+  "file_sha256": "7225c670e9aad2432410367e6b1456ea9f53e09a450106b151b5edccfd52dcdc",
+  "total_chars": 2659,
+  "line_count": 64,
+  "passed": true,
+  "strict_passed": true,
+  "errors": [],
+  "warnings": [],
+  "notices": [],
+  "ai_trace": {
+    "ai_vocab_count": 0,
+    "ai_vocab_density_per_1k": 0,
+    "ai_vocab_hits": [],
+    "weak_adverb_count": 0,
+    "weak_adverb_density_per_1k": 0,
+    "weak_adverb_hits": [],
+    "paragraph_unique_ratio": 1,
+    "max_paragraph_repeat": 1
+  },
+  "style_metrics": {
+    "total_cjk_chars": 2370,
+    "paragraph_count": 31,
+    "sentence_count": 52,
+    "avg_sentence_cjk": 45.58,
+    "avg_paragraph_cjk": 76.45,
+    "dialogue_ratio": 0.2595
+  }
+}
