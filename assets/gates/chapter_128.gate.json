@@ -1,0 +1,33 @@
+{
+  "chapter_file": "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\ainovel-engine\\03_chapters\\chapter_128.md",
+  "chapter_name": "chapter_128.md",
+  "chapter_number": 128,
+  "checked_at": "2026-12-03T05:10:43.803Z",
+  "file_mtime_ms": 1796274578786.2007,
+  "file_sha256": "ea95555e0ae41ef88cd502e7cef7b602a5f00276f988418aaf2b7f4f51f3749a",
+  "total_chars": 2669,
+  "line_count": 74,
+  "passed": true,
+  "strict_passed": true,
+  "errors": [],
+  "warnings": [],
+  "notices": [],
+  "ai_trace": {
+    "ai_vocab_count": 0,
+    "ai_vocab_density_per_1k": 0,
+    "ai_vocab_hits": [],
+    "weak_adverb_count": 0,
+    "weak_adverb_density_per_1k": 0,
+    "weak_adverb_hits": [],
+    "paragraph_unique_ratio": 1,
+    "max_paragraph_repeat": 1
+  },
+  "style_metrics": {
+    "total_cjk_chars": 2357,
+    "paragraph_count": 36,
+    "sentence_count": 57,
+    "avg_sentence_cjk": 41.35,
+    "avg_paragraph_cjk": 65.47,
+    "dialogue_ratio": 0.2257
+  }
+}
